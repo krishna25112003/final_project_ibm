@@ -1,0 +1,8 @@
+[user@project ~]$ python3
+Python 3.10.12 (main, ...)
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import EmotionDetection
+>>> from EmotionDetection.emotion_detection import emotion_detector
+>>> emotion_detector("I am really happy to see you")
+{'anger': 0.006366052, 'disgust': 0.001925184, 'fear': 0.00767554, 'joy': 0.9856526, 'sadness': 0.008453472, 'dominant_emotion': 'joy'}
+>>> exit()
